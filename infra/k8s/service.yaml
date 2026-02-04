@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: passionate-ramanujan-4982998fbb-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: passionate-ramanujan-4982998fbb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
